@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trap Proof Sweater Agent</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <main>
+    <header>
+      <p class="eyebrow">🎄 Fly.io Hack-mas personal agent 🎄</p>
+      <h1>Trap Proof<br><span>Sweater Agent</span></h1>
+      <p class="lede">I wear the ugliest sweater on the internet so your wallet doesn’t have to wear a 72-month payment plan.</p>
+      <div class="connector" id="connectorStatus">Checking Sprites GitHub connector…</div>
+    </header>
+
+    <section class="card form-card" aria-labelledby="check-title">
+      <h2 id="check-title">🧦 Sniff a money trap</h2>
+      <form id="trapForm">
+        <label>What is being sold?
+          <input name="label" value="$0 down car" maxlength="80" required>
+        </label>
+        <div class="grid">
+          <label>Upfront today ($)
+            <input name="upfront" type="number" min="0" step="0.01" value="0" required>
+          </label>
+          <label>Monthly payment ($)
+            <input name="monthly" type="number" min="0" step="0.01" value="399" required>
+          </label>
+          <label>Months
+            <input name="months" type="number" min="0" max="600" step="1" value="72" required>
+          </label>
+          <label>Fees ($)
+            <input name="fees" type="number" min="0" step="0.01" value="895" required>
+          </label>
+          <label>Cash price, if known ($)
+            <input name="cashPrice" type="number" min="0" step="0.01" value="22000">
+          </label>
+        </div>
+        <button type="submit">🚨 Reveal the real bill</button>
+      </form>
+      <div class="presets">
+        <button type="button" data-preset="car">🚗 $0-down car</button>
+        <button type="button" data-preset="sofa">🛋️ Rent-to-own sofa</button>
+        <button type="button" data-preset="phone">📱 “Free” phone</button>
+      </div>
+    </section>
+
+    <section class="card result" id="result" aria-live="polite">
+      <p class="placeholder">Your gloriously tacky verdict will appear here.</p>
+    </section>
+
+    <footer>
+      Educational estimates only, not financial advice. The GitHub token never enters this Sprite — calls go through the Sprites connector gateway.
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
