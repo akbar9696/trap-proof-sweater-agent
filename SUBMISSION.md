@@ -17,23 +17,32 @@ Trap Proof Sweater Agent is a gloriously tacky personal agent on a Fly.io Sprite
 
 🎄 I built Trap Proof Sweater Agent for @flydotio Hack-mas: a gloriously tacky personal agent on a Sprite that reveals the real bill behind “$0 down” deals and saves reports to GitHub through a Sprites connector — no GitHub token inside the Sprite.
 
-Demo: <PUBLIC_SPRITE_URL>
-Code: <GITHUB_REPO_URL>
+Demo: https://trap-proof-calbs.sprites.app
+Code: https://github.com/akbar9696/trap-proof-sweater-agent
 
 $0 down, $399/month, 72 months = a $29,623 bill. Smart convenience, or a trap wearing a Santa hat? 🧦🚨
 
 ## Submission fields
 
-- Code link: `<GITHUB_REPO_URL>`
-- Demo link: `<PUBLIC_DEMO_POST_OR_SPRITE_URL>`
+- Code link: https://github.com/akbar9696/trap-proof-sweater-agent
+- Demo link: https://trap-proof-calbs.sprites.app (public demo post URL menyusul, tag @flydotio)
 - Description: use the one-sentence description above.
 
 ## Hard stops before submitting
 
-- [ ] Fly.io did not require a payment card.
-- [ ] Sprite is running on welcome/Free credit only.
-- [ ] GitHub connector is granted only to this Sprite.
-- [ ] Connector status endpoint returns `ok: true`.
-- [ ] Save-report creates a real GitHub issue.
+- [x] Fly.io did not require a payment card.
+- [x] Sprite is running on welcome/Free credit only.
+- [x] GitHub connector is granted only to this Sprite.
+- [x] Connector status endpoint returns `ok: true`.
+- [x] Save-report creates a real GitHub issue.
 - [ ] Public demo post tags @flydotio.
 - [ ] Usage checked; destroy Sprite after demo/submission if there is any paid-plan risk.
+
+## Verified 26 Dec 2026 ~03:40 WIB
+
+- Health: `{"ok":true,"connectorConfigured":true,"repoConfigured":true}`
+- Connector status: `ok:true`, repo `akbar9696/trap-proof-sweater-agent` (public)
+- Save-report issue: https://github.com/akbar9696/trap-proof-sweater-agent/issues/1
+- Analyze preset: TRAP ALERT 96/100, true cost $29,623
+- Local tests: 3/3 pass. Usage ~14.8 cpu-s / 0.030 GiB-h, spend limit set $1, no card.
+- Remaining before submit: public demo post tagging @flydotio + Hack-mas submission form (target safe 1 Jan 2027 15:00 WIB).
